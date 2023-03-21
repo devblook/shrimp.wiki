@@ -3,11 +3,11 @@
 
 Permission| Description
 -- | --
-shrimp.op | This permission gives access to reload config.
-shrimp.sethome | This permission gives acces to sethome.
-shrimp.homes | This permission gives acces to get all homes the user and send message with commponents for clickeable.
-shrimp.deletehome | This permission gives acces to teleport home.
-shrimp.home | This permission gives acces to teleport home.
+shrimp.op | Gives access to reload config.
+shrimp.sethome | Gives acces to sethome.
+shrimp.homes | Gives acces to get all homes the user and send message with commponents for clickeable.
+shrimp.deletehome | Gives acces to teleport home.
+shrimp.home | Gives acces to teleport home.
 
 <!--EndFragment-->
 </body>
