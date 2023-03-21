@@ -1,7 +1,7 @@
 <html><body>
-<!--StartFragment--><h3>Lista de permisos</h3>
+<!--StartFragment--><h3>List Permission</h3>
 
-Permiso | Descripción
+Permission| Description
 -- | --
 shrimp.op | This permission gives access to reload config.
 shrimp.sethome | This permission gives acces to sethome.
