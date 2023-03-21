@@ -11,4 +11,4 @@ shrimp.home | This permission gives acces to teleport home.
 
 <!--EndFragment-->
 </body>
-</html>es for remove homes.
+</html>.
