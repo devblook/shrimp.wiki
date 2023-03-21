@@ -1,4 +1,4 @@
-## Overview
+## Commands List
 
 - **[Basic Commands](#parse-commands)**
   - [`/homes -> message all homes`](#->)
