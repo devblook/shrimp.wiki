@@ -1,7 +1,8 @@
 ## Overview
 
-- **[Parse Commands](#parse-commands)**
-  - [`/papi bcparse <player|me> <string>`](#papi-bcparse)
-  - [`/papi cmdparse <player|me> <string>`](#papi-cmdparse)
-  - [`/papi parse <player|me> <string>`](#papi-parse)
-  - [`/papi parserel <player> <player> <string>`](#papi-parserel)
+- **[Basic Commands](#parse-commands)**
+  - [`/homes -> message all homes.
+  - [`/sethome <name_home> -> sethome in you location.
+  - [`/deletehome <name_home> -> deletehome with name.
+  - [`/home <name_home> <name_home> -> teleport home with name.
+  - [`/shrimp reload -> reload configuration.
